@@ -14,4 +14,4 @@ The program is compatible with the Schism multiple variable output written with 
 # Prerequisites
 
 The python code relies on a python anaconda installation with packages as in requirements.txt
-for netcdf handling.
+for netcdf handling, which is typically already available in different hpc environments.
