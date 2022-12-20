@@ -19,5 +19,5 @@ for netcdf handling, which is typically already available in different hpc envir
 
 
 # GUI overview
-
+![](https://github.com/BenjaminJacob86/schismview/blob/main/doc/ControlPanel.png)
 
