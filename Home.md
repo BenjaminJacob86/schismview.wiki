@@ -19,7 +19,11 @@ for netcdf handling, which is typically already available in different hpc envir
 
 
 # GUI overview
+The gui consists of a control pannel
+![](https://github.com/BenjaminJacob86/schismview/blob/main/doc/ControlPanel.png)
+
+and a main plot window displaying the selected variable.
 ![](https://github.com/BenjaminJacob86/schismview/blob/main/doc/plotwindow.png)
 
-![](https://github.com/BenjaminJacob86/schismview/blob/main/doc/ControlPanel.png)
+
 
